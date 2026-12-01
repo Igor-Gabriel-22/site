@@ -5,8 +5,8 @@
    ========================================================= */
 
 :root {
-  --cor-primaria: #1d4ed8;      /* Azul principal (mude para a cor da profissão!) */
-  --cor-primaria-escura: #1e3a8a;
+  --cor-primaria: #c71d1d;      /* Azul principal (mude para a cor da profissão!) */
+  --cor-primaria-escura: #e51717;
   --cor-destaque: #0ea5e9;
   --cor-fundo: #ffffff;
   --cor-fundo-suave: #f1f5f9;
@@ -58,7 +58,7 @@ body {
 }
 
 .logo span {
-  color: #93c5fd;
+  color: #ffa4a4;
 }
 
 .menu {
@@ -86,7 +86,7 @@ body {
 /* Hero (Banner Inicial) */
 .hero {
   background: linear-gradient(135deg, var(--cor-primaria-escura), var(--cor-primaria));
-  color: #ffffff;
+  color: #000000;
   padding: 60px 0;
 }
 
@@ -116,7 +116,7 @@ body {
   font-size: 1.08rem;
   max-width: 680px;
   margin-bottom: 24px;
-  color: #e2e8f0;
+  color: #000000;
 }
 
 .botoes-hero {
@@ -138,20 +138,20 @@ body {
 }
 
 .btn-primario {
-  background-color: #ffffff;
-  color: var(--cor-primaria-escura);
+  background-color: #000000;
+  color: white;
 }
 
 .secao .btn-primario,
 .card .btn-primario {
-  background-color: var(--cor-primaria);
+  background-color: #c71d1d;
   color: #ffffff;
 }
 
 .btn-secundario {
   background-color: transparent;
-  color: #ffffff;
-  border: 2px solid #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
 }
 
 /* Cabeçalho das Páginas Internas */
@@ -177,7 +177,7 @@ body {
 }
 
 .secao-destaque {
-  background-color: var(--cor-primaria-escura);
+  background-color: #e51717;
   color: #ffffff;
   text-align: center;
 }
@@ -185,13 +185,13 @@ body {
 .secao-destaque p {
   max-width: 640px;
   margin: 10px auto 22px;
-  color: #cbd5e1;
+  color: #ffdbdb;
 }
 
 .secao h2 {
   font-size: 1.5rem;
   margin-bottom: 8px;
-  color: var(--cor-primaria-escura);
+  color: black;
 }
 
 .secao-destaque h2 {
@@ -225,7 +225,7 @@ body {
 
 .card h2,
 .card h3 {
-  color: var(--cor-primaria-escura);
+  color: #6b3535;
   margin-bottom: 10px;
 }
 
@@ -280,8 +280,8 @@ body {
 
 /* Rodapé */
 .rodape {
-  background-color: #0f172a;
-  color: #cbd5e1;
+  background-color: #c71d1d;
+  color: #ffffff;
   text-align: center;
   padding: 24px 0;
   font-size: 0.9rem;
@@ -290,5 +290,5 @@ body {
 .rodape .creditos {
   margin-top: 6px;
   font-size: 0.85rem;
-  color: #94a3b8;
+  color: #ffbaba;
 }
