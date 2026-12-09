@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Materiais, Banner e E-book em PDF | Viva Sua Profissão</title>
+  <meta name="description" content="Visualize o banner oficial de divulgação da Medicina e baixe ou leia gratuitamente o E-book completo do projeto em PDF.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container">
+      <a href="../index.html" class="logo">Viva Sua <span>Profissão</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="../origem.html">Origem</a></li>
+          <li><a href="habilidades.html">Habilidades &amp; Mercado</a></li>
+          <li><a href="materiais.html" class="ativo">Materiais &amp; E-book</a></li>
+          <li><a href="sobre.html">Sobre o Projeto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecalho-pagina">
+      <div class="container">
+        <div class="cabecalho-pagina-grid">
+          <div>
+            <span class="etiqueta">Central de Conteúdo &amp; Downloads</span>
+            <h1>Banner Oficial &amp; E-book em PDF</h1>
+            <p>Acesse a peça visual de divulgação do portal e faça o download ou leitura online do documento completo em PDF apresentando o projeto.</p>
+          </div>
+          <figure class="moldura-imagem">
+            <img src="../img/ebook-medicina.jpg" alt="Capa ilustrativa do E-book Viva Sua Profissão Medicina com estetoscópio">
+            <figcaption class="legenda-imagem">E-book gratuito em PDF disponível para leitura e download.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER OFICIAL DE DIVULGAÇÃO -->
+    <section class="secao">
+      <div class="container">
+        <h2>Banner de Divulgação da Medicina</h2>
+        <p class="subtitulo">Banner padronizado com o estilo visual do site, unindo elementos clínicos, tecnologia e formação médica.</p>
+
+        <div class="caixa-banner">
+          <div class="banner-visual">
+            <img src="../img/banner-medicina.jpg" alt="Banner oficial de divulgação da profissão médica do projeto Viva Sua Profissão">
+          </div>
+          <div class="banner-barra">
+            <div>
+              <h3>Viva Sua Profissão — Medicina</h3>
+              <p>“Ciência que acolhe, vocação que salva vidas.” • Formato digital pronto para divulgação.</p>
+            </div>
+            <a href="../img/banner-medicina.jpg" download="banner-medicina-viva-sua-profissao.jpg" class="btn btn-primario">Baixar Banner (JPG)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SESSÃO DO E-BOOK EM PDF -->
+    <section id="ebook-pdf" class="secao secao-cinza">
+      <div class="container">
+        <h2>E-book Oficial do Projeto (PDF)</h2>
+        <p class="subtitulo">Leia diretamente no navegador ou baixe o PDF com a apresentação completa do projeto trabalhado e o guia da carreira médica.</p>
+
+        <div class="grid-duas-colunas">
+          <div class="card">
+            <span class="etiqueta">Documento Completo • 6 Páginas</span>
+            <h3>Guia da Carreira &amp; Apresentação do Projeto</h3>
+            <p>Este documento em PDF reúne a explicação detalhada de como o site foi planejado e construído, além do guia informativo sobre a profissão:</p>
+            <ul class="lista-simples">
+              <li><strong>Apresentação do Projeto:</strong> Objetivo, público-alvo, arquitetura das páginas e escolha pelo GitHub Pages.</li>
+              <li><strong>Capítulo 1:</strong> O que faz um médico no dia a dia, ferramentas clínicas e locais de trabalho.</li>
+              <li><strong>Capítulo 2:</strong> Formação acadêmica em 3 etapas (ensino médio, 6 anos de faculdade e CRM/residência) e habilidades.</li>
+              <li><strong>Capítulo 3:</strong> Áreas de atuação, mercado de trabalho e conclusão do projeto.</li>
+            </ul>
+
+            <div class="ebook-acoes">
+              <a href="../docs/ebook-medicina-viva-sua-profissao.pdf" download="Ebook-Viva-Sua-Profissao-Medicina.pdf" class="btn btn-primario">Baixar E-book (PDF)</a>
+              <a href="../docs/ebook-medicina-viva-sua-profissao.pdf" target="_blank" rel="noopener" class="btn-outline-card">Ler em Nova Aba</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="etiqueta">Acesso Personalizado</span>
+            <h3>Receba seu Guia e Registre seu Interesse</h3>
+            <p>Preencha seu nome e e-mail para registrar sua participação na Landing Page e iniciar o download imediato do PDF:</p>
+            <form class="form-simulado" id="form-ebook">
+              <label for="nome">Seu nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+              <label for="email">Seu melhor e-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+
+              <button type="submit" class="btn btn-primario">Liberar e Baixar E-book (PDF)</button>
+            </form>
+
+            <div class="mensagem-sucesso" id="ebook-feedback" hidden>
+              <p><strong>Pronto! Seu E-book em PDF foi liberado.</strong></p>
+              <p>Caso o download não inicie automaticamente, utilize o botão abaixo:</p>
+              <p style="margin-top: 8px;">
+                <a href="../docs/ebook-medicina-viva-sua-profissao.pdf" download="Ebook-Viva-Sua-Profissao-Medicina.pdf">Clique aqui para baixar o PDF agora</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- LEITOR EMBUTIDO DO E-BOOK PDF -->
+        <div class="ebook-leitor">
+          <div class="ebook-leitor-barra">
+            <span><strong>Leitor Online:</strong> E-book Viva Sua Profissão — Medicina (PDF)</span>
+            <a href="../docs/ebook-medicina-viva-sua-profissao.pdf" download="Ebook-Viva-Sua-Profissao-Medicina.pdf" style="color: #fda4af; font-weight: bold; text-decoration: none;">Download Direto ↓</a>
+          </div>
+          <iframe src="../docs/ebook-medicina-viva-sua-profissao.pdf#view=FitH" title="Visualizador do E-book Viva Sua Profissão Medicina em PDF">
+            <p>Seu navegador não suporta visualização embutida de PDF. <a href="../docs/ebook-medicina-viva-sua-profissao.pdf">Clique aqui para abrir ou baixar o E-book.</a></p>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto <strong>Viva Sua Profissão</strong> — Curso Técnico em Desenvolvimento de Sistemas (Proz Educação)</p>
+      <p class="creditos">Desenvolvido por: Igor Gabriel Neres do Valle</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById("form-ebook");
+      const feedback = document.getElementById("ebook-feedback");
+      if (!form || !feedback) return;
+
+      form.addEventListener("submit", function (evento) {
+        evento.preventDefault();
+        feedback.hidden = false;
+
+        const linkDownload = document.createElement("a");
+        linkDownload.href = "../docs/ebook-medicina-viva-sua-profissao.pdf";
+        linkDownload.download = "Ebook-Viva-Sua-Profissao-Medicina.pdf";
+        document.body.appendChild(linkDownload);
+        linkDownload.click();
+        document.body.removeChild(linkDownload);
+      });
+    })();
+  </script>
+
+</body>
+</html>

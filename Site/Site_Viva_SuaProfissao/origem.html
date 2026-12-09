@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origem da Medicina | Viva Sua Profissão</title>
+  <meta name="description"
+    content="Landing page interativa sobre a origem da Medicina, evolução histórica, áreas de atuação e download do guia em PDF do projeto Viva Sua Profissão.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
+  <header class="topo">
+    <div class="container">
+      <a href="index.html" class="logo">Viva Sua <span>Profissão</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="origem.html" class="ativo">Origem</a></li>
+          <li><a href="pages/habilidades.html">Habilidades &amp; Mercado</a></li>
+          <li><a href="pages/materiais.html">Materiais &amp; E-book</a></li>
+          <li><a href="pages/sobre.html">Sobre o Projeto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO LANDING PAGE COM SLOGAN E IMAGEM DE MEDICINA -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="etiqueta">Landing Page Oficial • Origem &amp; Vocação</span>
+            <p class="slogan-destaque">“Ciência que acolhe, vocação que salva vidas.”</p>
+            <h1>Da origem do cuidado humano à Medicina moderna</h1>
+            <p>
+              Desde a Antiguidade, a Medicina nasceu da observação, do estudo e da vontade de aliviar o
+              sofrimento. Explore como essa trajetória moldou a profissão médica atual, gere sua trilha
+              personalizada e baixe o E-book completo em PDF.
+            </p>
+            <div class="botoes-hero">
+              <a href="#cadastro-guia" class="btn btn-primario">Gerar Minha Trilha Agora</a>
+              <a href="docs/ebook-medicina-viva-sua-profissao.pdf" download="Ebook-Viva-Sua-Profissao-Medicina.pdf" class="btn btn-secundario">Baixar E-book (PDF)</a>
+            </div>
+          </div>
+
+          <figure class="hero-imagem">
+            <img src="img/medicina-hero.jpg"
+              alt="Ilustração médica com estetoscópio, cruz vermelha, tablet clínico e batimento cardíaco no padrão visual do site">
+            <figcaption class="legenda-imagem">Medicina: tradição em cuidar, tecnologia para diagnosticar.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DE MÉTRICAS DA CARREIRA -->
+    <section class="faixa-metricas" aria-label="Resumo da carreira médica">
+      <div class="container">
+        <div class="grid-metricas">
+          <div class="metrica-item">
+            <span class="metrica-valor">Século V a.C.</span>
+            <span class="metrica-label">Nascimento da Medicina clínica</span>
+          </div>
+          <div class="metrica-item">
+            <span class="metrica-valor">6 Anos</span>
+            <span class="metrica-label">Formação superior integral</span>
+          </div>
+          <div class="metrica-item">
+            <span class="metrica-valor">4 Frentes</span>
+            <span class="metrica-label">Trilhas interativas no portal</span>
+          </div>
+          <div class="metrica-item">
+            <span class="metrica-valor">E-book PDF</span>
+            <span class="metrica-label">Guia completo e gratuito</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER DE DIVULGAÇÃO INTEGRADO À LANDING PAGE -->
+    <section class="secao secao-cinza">
+      <div class="container">
+        <div class="caixa-banner">
+          <div class="banner-visual">
+            <img src="img/banner-medicina.jpg" alt="Banner oficial do site Viva Sua Profissão Medicina com tablet clínico, estetoscópio e diploma médico">
+          </div>
+          <div class="banner-barra">
+            <div>
+              <h3>Por que conhecer a carreira médica no Viva Sua Profissão?</h3>
+              <p>Reunimos história, habilidades práticas, mercado de trabalho e um guia completo em PDF em um só lugar.</p>
+            </div>
+            <a href="pages/materiais.html#ebook-pdf" class="btn btn-primario">Ler E-book Online</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINHA DO TEMPO INTERATIVA DA ORIGEM DA MEDICINA -->
+    <section id="explorar-origem" class="secao">
+      <div class="container">
+        <h2>A Evolução da Medicina ao Longo do Tempo</h2>
+        <p class="subtitulo">Selecione um marco histórico abaixo para descobrir como a profissão se transformou e ver a ilustração correspondente.</p>
+
+        <div class="abas-origem" role="tablist" aria-label="Marcos históricos da Medicina">
+          <button type="button" class="btn-aba ativo" data-era="antiguidade" role="tab" aria-selected="true">1. Antiguidade &amp; Hipócrates</button>
+          <button type="button" class="btn-aba" data-era="moderna" role="tab" aria-selected="false">2. Revolução Científica</button>
+          <button type="button" class="btn-aba" data-era="brasil" role="tab" aria-selected="false">3. Medicina no Brasil</button>
+          <button type="button" class="btn-aba" data-era="digital" role="tab" aria-selected="false">4. Era Digital &amp; Futuro</button>
+        </div>
+
+        <div class="bloco-ilustrado">
+          <article class="card painel-origem" id="painel-origem" aria-live="polite">
+            <span class="etiqueta" id="origem-etiqueta">Século V a.C. • Raízes da Profissão</span>
+            <h3 id="origem-titulo">Hipócrates e o nascimento da Medicina baseada na observação</h3>
+            <p id="origem-descricao">
+              Considerado o pai da Medicina, Hipócrates separou a prática médica das explicações místicas,
+              defendendo a observação clínica dos sintomas, a ética profissional e o respeito absoluto à vida
+              do paciente.
+            </p>
+            <p id="origem-conexao">
+              <strong>Ligação com o dia a dia atual:</strong> o exame clínico e a escuta atenta continuam
+              sendo a base de toda consulta médica.
+            </p>
+            <div class="painel-acoes">
+              <a href="index.html" id="origem-link-primario" class="btn btn-primario">Ver Rotina no Início</a>
+              <a href="pages/habilidades.html" class="btn-outline-card">Ver Habilidades Necessárias</a>
+            </div>
+          </article>
+
+          <figure class="moldura-imagem">
+            <img id="origem-imagem" src="img/medicina-hero.jpg" alt="Ilustração médica representando a prática clínica">
+            <figcaption class="legenda-imagem" id="origem-legenda">Observação clínica e cuidado humano como base da profissão.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO FUNCIONAL: DESCOBRIR ÁREA + FORMULÁRIO DA LANDING PAGE -->
+    <section id="cadastro-guia" class="secao secao-cinza">
+      <div class="container">
+        <h2>Descubra Sua Área &amp; Gere Sua Trilha Personalizada</h2>
+        <p class="subtitulo">Escolha uma área de atuação na Medicina e preencha o formulário para liberar recomendações e acesso rápido ao E-book em PDF.</p>
+
+        <div class="grid-duas-colunas">
+
+          <!-- SELETOR INTERATIVO DE ÁREA MÉDICA -->
+          <div class="card">
+            <span class="etiqueta">Interatividade • Perfil Profissional</span>
+            <h3>Qual área da Medicina combina com você?</h3>
+            <p>Escolha uma frente de atuação para ver o foco principal e onde continuar seus estudos no site:</p>
+
+            <div class="lista-areas" role="group" aria-label="Áreas da Medicina">
+              <button type="button" class="btn-area ativo" data-area="Clínica Médica">Clínica Médica</button>
+              <button type="button" class="btn-area" data-area="Cirurgia">Cirurgia</button>
+              <button type="button" class="btn-area" data-area="Pediatria">Pediatria</button>
+              <button type="button" class="btn-area" data-area="Saúde Preventiva">Saúde Preventiva</button>
+            </div>
+
+            <div class="resultado-area" id="resultado-area">
+              <h3 id="area-titulo">Clínica Médica</h3>
+              <p id="area-texto">
+                Atua no atendimento integral de jovens e adultos, investigando sintomas, solicitando
+                exames e acompanhando tratamentos contínuos.
+              </p>
+              <p id="area-dica">
+                <strong>Recomendação no portal:</strong> confira as competências de diagnóstico em <a href="pages/habilidades.html">Habilidades &amp; Mercado</a>.
+              </p>
+            </div>
+          </div>
+
+          <!-- FORMULÁRIO FUNCIONAL DA LANDING PAGE -->
+          <div class="card">
+            <span class="etiqueta">Landing Page Funcional</span>
+            <h3>Receba o Plano de Estudos de Medicina</h3>
+            <p>Preencha seus dados para gerar sua trilha personalizada e liberar o E-book oficial em PDF:</p>
+
+            <form class="form-simulado" id="form-landing">
+              <label for="landing-nome">Seu nome</label>
+              <input type="text" id="landing-nome" name="nome" placeholder="Digite seu nome completo" required>
+
+              <label for="landing-email">Seu melhor e-mail</label>
+              <input type="email" id="landing-email" name="email" placeholder="voce@exemplo.com" required>
+
+              <label for="landing-area">Área de maior interesse</label>
+              <select id="landing-area" name="area">
+                <option value="Clínica Médica">Clínica Médica</option>
+                <option value="Cirurgia">Cirurgia</option>
+                <option value="Pediatria">Pediatria</option>
+                <option value="Saúde Preventiva">Saúde Preventiva</option>
+              </select>
+
+              <button type="submit" class="btn btn-primario">Gerar Minha Trilha Agora</button>
+            </form>
+
+            <div class="mensagem-sucesso" id="landing-feedback" hidden></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPA CONECTADO COM TODAS AS ABAS DO SITE E IMAGENS DA SAÚDE -->
+    <section class="secao">
+      <div class="container">
+        <h2>Continue Explorando o Portal</h2>
+        <p class="subtitulo">Cada página aprofunda uma etapa essencial sobre a carreira de Médico(a) com conteúdo e ilustrações padronizadas.</p>
+
+        <div class="grid-cards">
+          <article class="card card-link">
+            <div>
+              <img src="img/atendimento-medico.jpg" alt="Ferramentas clínicas e atendimento médico" class="card-imagem">
+              <h3>Início</h3>
+              <p>Veja o resumo completo da profissão médica, instrumentos utilizados e locais de atuação.</p>
+            </div>
+            <a href="index.html" class="btn-outline-card">Ir para Início</a>
+          </article>
+
+          <article class="card card-link">
+            <div>
+              <img src="img/formacao-medica.jpg" alt="Livro médico, formatura e microscópio" class="card-imagem">
+              <h3>Habilidades &amp; Mercado</h3>
+              <p>Descubra as hard skills, soft skills e os 3 passos da escola até o registro no CRM.</p>
+            </div>
+            <a href="pages/habilidades.html" class="btn-outline-card">Ver Habilidades</a>
+          </article>
+
+          <article class="card card-link">
+            <div>
+              <img src="img/ebook-medicina.jpg" alt="E-book oficial sobre Medicina e estetoscópio" class="card-imagem">
+              <h3>Materiais &amp; E-book</h3>
+              <p>Acesse o banner oficial de divulgação e faça o download do E-book completo em PDF.</p>
+            </div>
+            <a href="pages/materiais.html" class="btn-outline-card">Acessar E-book (PDF)</a>
+          </article>
+
+          <article class="card card-link">
+            <div>
+              <img src="img/projeto-portal.jpg" alt="Notebook com portal médico e código web" class="card-imagem">
+              <h3>Sobre o Projeto</h3>
+              <p>Entenda a arquitetura estática do site, hospedagem no GitHub Pages e créditos.</p>
+            </div>
+            <a href="pages/sobre.html" class="btn-outline-card">Conhecer o Projeto</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAMADA FINAL COM SLOGAN -->
+    <section class="secao secao-destaque">
+      <div class="container">
+        <h2>“Ciência que acolhe, vocação que salva vidas.”</h2>
+        <p>
+          Agora que você conhece a origem e o propósito da Medicina, dê o próximo passo: explore as habilidades
+          exigidas ou baixe gratuitamente o E-book oficial em PDF com a apresentação do projeto.
+        </p>
+        <div class="botoes-hero">
+          <a href="pages/habilidades.html" class="btn btn-primario">Ver Trilha de Formação</a>
+          <a href="pages/materiais.html#ebook-pdf" class="btn btn-secundario">Baixar E-book em PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto <strong>Viva Sua Profissão</strong> — Curso Técnico em Desenvolvimento de Sistemas (Proz Educação)</p>
+      <p class="creditos">Desenvolvido por: Igor Gabriel Neres do Valle</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const marcosOrigem = {
+        antiguidade: {
+          etiqueta: "Século V a.C. • Raízes da Profissão",
+          titulo: "Hipócrates e o nascimento da Medicina baseada na observação",
+          descricao: "Considerado o pai da Medicina, Hipócrates separou a prática médica das explicações místicas, defendendo a observação clínica dos sintomas, a ética profissional e o respeito absoluto à vida do paciente.",
+          conexao: "Ligação com o dia a dia atual: o exame clínico e a escuta atenta continuam sendo a base de toda consulta médica.",
+          linkTexto: "Ver Rotina no Início",
+          linkHref: "index.html",
+          imagem: "img/medicina-hero.jpg",
+          legenda: "Observação clínica e cuidado humano como base da profissão."
+        },
+        moderna: {
+          etiqueta: "Séculos XVII – XIX • Ciência & Higiene",
+          titulo: "Estetoscópio, vacinas e o avanço do diagnóstico clínico",
+          descricao: "Com a invenção do estetoscópio, dos estudos microbiológicos e das primeiras vacinas, a Medicina passou a identificar causas invisíveis de doenças e salvar milhões de vidas com prevenção.",
+          conexao: "Ligação com ferramentas e estudos: entender anatomia, fisiologia e exames clínicos é essencial na formação médica.",
+          linkTexto: "Ver Habilidades Técnicas",
+          linkHref: "pages/habilidades.html",
+          imagem: "img/atendimento-medico.jpg",
+          legenda: "Instrumentos de avaliação clínica evoluíram para diagnósticos precisos."
+        },
+        brasil: {
+          etiqueta: "1808 até Hoje • Saúde no Brasil",
+          titulo: "Das primeiras faculdades de Medicina à atuação pelo SUS e clínicas",
+          descricao: "A criação das primeiras escolas médicas na Bahia e no Rio de Janeiro abriu caminho para o ensino superior nacional, formando profissionais para hospitais, postos de saúde e pesquisa científica.",
+          conexao: "Ligação com o mercado brasileiro: após 6 anos de graduação e registro no CRM, há diversas áreas para atuar.",
+          linkTexto: "Ver Trilha de Formação",
+          linkHref: "pages/habilidades.html",
+          imagem: "img/formacao-medica.jpg",
+          legenda: "Ensino superior sólido, laboratório e internato na formação brasileira."
+        },
+        digital: {
+          etiqueta: "Século XXI • Inovação e Tecnologia",
+          titulo: "Prontuários eletrônicos, telemedicina e diagnósticos inteligentes",
+          descricao: "Hoje o médico une empatia humana a sistemas digitais de prontuários, exames de alta resolução e tecnologia hospitalar, ampliando o alcance e a precisão dos cuidados com a saúde.",
+          conexao: "Ligação com o portal: baixe nosso E-book em PDF e conheça também como este site foi estruturado.",
+          linkTexto: "Explorar Materiais & E-book",
+          linkHref: "pages/materiais.html",
+          imagem: "img/projeto-portal.jpg",
+          legenda: "Integração entre saúde digital, sistemas web e cuidado ao paciente."
+        }
+      };
+
+      const areasMedicas = {
+        "Clínica Médica": {
+          texto: "Atua no atendimento integral de jovens e adultos, investigando sintomas, solicitando exames e acompanhando tratamentos contínuos.",
+          dica: "Recomendação no portal: confira as competências de diagnóstico em Habilidades & Mercado.",
+          linkHref: "pages/habilidades.html",
+          linkLabel: "Habilidades & Mercado"
+        },
+        "Cirurgia": {
+          texto: "Realiza procedimentos e intervenções cirúrgicas em ambiente hospitalar, exigindo precisão técnica, trabalho em equipe e equilíbrio emocional.",
+          dica: "Recomendação no portal: veja onde o médico pode atuar na página Início.",
+          linkHref: "index.html",
+          linkLabel: "Início"
+        },
+        "Pediatria": {
+          texto: "Dedica-se ao cuidado, crescimento saudável, vacinação e prevenção de doenças em bebês, crianças e adolescentes.",
+          dica: "Recomendação no portal: acesse guias e o E-book em PDF em Materiais & E-book.",
+          linkHref: "pages/materiais.html",
+          linkLabel: "Materiais & E-book"
+        },
+        "Saúde Preventiva": {
+          texto: "Foca na promoção da saúde coletiva, orientação de pacientes e prevenção de doenças em postos de saúde e comunidades.",
+          dica: "Recomendação no portal: entenda o propósito social do portal em Sobre o Projeto.",
+          linkHref: "pages/sobre.html",
+          linkLabel: "Sobre o Projeto"
+        }
+      };
+
+      const botoesAba = document.querySelectorAll(".btn-aba");
+      const elEtiqueta = document.getElementById("origem-etiqueta");
+      const elTitulo = document.getElementById("origem-titulo");
+      const elDescricao = document.getElementById("origem-descricao");
+      const elConexao = document.getElementById("origem-conexao");
+      const elLinkPrimario = document.getElementById("origem-link-primario");
+      const elImagem = document.getElementById("origem-imagem");
+      const elLegenda = document.getElementById("origem-legenda");
+
+      botoesAba.forEach(function (botao) {
+        botao.addEventListener("click", function () {
+          const chave = botao.getAttribute("data-era");
+          const dados = marcosOrigem[chave];
+          if (!dados) return;
+
+          botoesAba.forEach(function (item) {
+            item.classList.remove("ativo");
+            item.setAttribute("aria-selected", "false");
+          });
+          botao.classList.add("ativo");
+          botao.setAttribute("aria-selected", "true");
+
+          elEtiqueta.textContent = dados.etiqueta;
+          elTitulo.textContent = dados.titulo;
+          elDescricao.textContent = dados.descricao;
+          elConexao.textContent = "";
+          const strong = document.createElement("strong");
+          const partes = dados.conexao.split(":");
+          strong.textContent = partes[0] + ":";
+          elConexao.appendChild(strong);
+          elConexao.appendChild(document.createTextNode(partes.slice(1).join(":")));
+          elLinkPrimario.textContent = dados.linkTexto;
+          elLinkPrimario.setAttribute("href", dados.linkHref);
+          if (elImagem && dados.imagem) {
+            elImagem.setAttribute("src", dados.imagem);
+          }
+          if (elLegenda && dados.legenda) {
+            elLegenda.textContent = dados.legenda;
+          }
+        });
+      });
+
+      const botoesArea = document.querySelectorAll(".btn-area");
+      const elAreaTitulo = document.getElementById("area-titulo");
+      const elAreaTexto = document.getElementById("area-texto");
+      const elAreaDica = document.getElementById("area-dica");
+      const selectArea = document.getElementById("landing-area");
+
+      function atualizarArea(nomeArea) {
+        const info = areasMedicas[nomeArea];
+        if (!info) return;
+
+        botoesArea.forEach(function (btn) {
+          btn.classList.toggle("ativo", btn.getAttribute("data-area") === nomeArea);
+        });
+
+        elAreaTitulo.textContent = nomeArea;
+        elAreaTexto.textContent = info.texto;
+        elAreaDica.textContent = "";
+        const strong = document.createElement("strong");
+        strong.textContent = "Recomendação no portal: ";
+        const textoAntesLink = info.dica.replace("Recomendação no portal: ", "").replace(info.linkLabel + ".", "");
+        const link = document.createElement("a");
+        link.href = info.linkHref;
+        link.textContent = info.linkLabel;
+        elAreaDica.appendChild(strong);
+        elAreaDica.appendChild(document.createTextNode(textoAntesLink));
+        elAreaDica.appendChild(link);
+        elAreaDica.appendChild(document.createTextNode("."));
+
+        if (selectArea && selectArea.value !== nomeArea) {
+          selectArea.value = nomeArea;
+        }
+      }
+
+      botoesArea.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          atualizarArea(btn.getAttribute("data-area"));
+        });
+      });
+
+      if (selectArea) {
+        selectArea.addEventListener("change", function () {
+          atualizarArea(selectArea.value);
+        });
+      }
+
+      const form = document.getElementById("form-landing");
+      const feedback = document.getElementById("landing-feedback");
+      const inputNome = document.getElementById("landing-nome");
+      const inputEmail = document.getElementById("landing-email");
+
+      function exibirConfirmacao(nome, email, area) {
+        const infoArea = areasMedicas[area] || areasMedicas["Clínica Médica"];
+        feedback.textContent = "";
+
+        const p1 = document.createElement("p");
+        const strongNome = document.createElement("strong");
+        strongNome.textContent = "Cadastro registrado para " + nome + "!";
+        p1.appendChild(strongNome);
+
+        const p2 = document.createElement("p");
+        p2.textContent = "Sua trilha inicial em " + area + " está pronta para o e-mail " + email + ".";
+
+        const p3 = document.createElement("p");
+        p3.appendChild(document.createTextNode("Próximo passo: "));
+        const aPdf = document.createElement("a");
+        aPdf.href = "docs/ebook-medicina-viva-sua-profissao.pdf";
+        aPdf.download = "Ebook-Viva-Sua-Profissao-Medicina.pdf";
+        aPdf.textContent = "Baixar E-book (PDF)";
+        p3.appendChild(aPdf);
+        p3.appendChild(document.createTextNode(", acessar "));
+        const aMateriais = document.createElement("a");
+        aMateriais.href = "pages/materiais.html#ebook-pdf";
+        aMateriais.textContent = "Materiais & E-book";
+        p3.appendChild(aMateriais);
+        p3.appendChild(document.createTextNode(" ou conferir "));
+        const aArea = document.createElement("a");
+        aArea.href = infoArea.linkHref;
+        aArea.textContent = infoArea.linkLabel;
+        p3.appendChild(aArea);
+        p3.appendChild(document.createTextNode("."));
+
+        feedback.appendChild(p1);
+        feedback.appendChild(p2);
+        feedback.appendChild(p3);
+        feedback.hidden = false;
+      }
+
+      try {
+        const salvo = localStorage.getItem("vivaProfissaoOrigemLead");
+        if (salvo) {
+          const dadosSalvos = JSON.parse(salvo);
+          if (dadosSalvos && dadosSalvos.nome && dadosSalvos.email && dadosSalvos.area) {
+            atualizarArea(dadosSalvos.area);
+            exibirConfirmacao(dadosSalvos.nome, dadosSalvos.email, dadosSalvos.area);
+          }
+        }
+      } catch (e) {
+        // Ignora indisponibilidade de localStorage em ambientes restritos
+      }
+
+      if (form) {
+        form.addEventListener("submit", function (evento) {
+          evento.preventDefault();
+          const nome = inputNome.value.trim();
+          const email = inputEmail.value.trim();
+          const area = selectArea.value;
+
+          if (!nome || !email) return;
+
+          atualizarArea(area);
+          exibirConfirmacao(nome, email, area);
+
+          try {
+            localStorage.setItem(
+              "vivaProfissaoOrigemLead",
+              JSON.stringify({ nome: nome, email: email, area: area })
+            );
+          } catch (e) {
+            // Ignora indisponibilidade de localStorage
+          }
+        });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>

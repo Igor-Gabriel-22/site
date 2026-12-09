@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre o Projeto Medicina | Viva Sua Profissão</title>
+  <meta name="description" content="Conheça a arquitetura do site Viva Sua Profissão, desenvolvido para apresentar a carreira médica, sua estrutura de navegação e justificativa técnica.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container">
+      <a href="../index.html" class="logo">Viva Sua <span>Profissão</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="../origem.html">Origem</a></li>
+          <li><a href="habilidades.html">Habilidades &amp; Mercado</a></li>
+          <li><a href="materiais.html">Materiais &amp; E-book</a></li>
+          <li><a href="sobre.html" class="ativo">Sobre o Projeto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecalho-pagina">
+      <div class="container">
+        <div class="cabecalho-pagina-grid">
+          <div>
+            <span class="etiqueta">Documentação &amp; Créditos</span>
+            <h1>Sobre o Projeto &amp; Arquitetura</h1>
+            <p>Conheça a organização técnica do portal, a padronização visual adotada e o propósito educacional do trabalho sobre Medicina.</p>
+          </div>
+          <figure class="moldura-imagem">
+            <img src="../img/projeto-portal.jpg" alt="Notebook exibindo portal de saúde com cruz vermelha, código web e estetoscópio">
+            <figcaption class="legenda-imagem">Desenvolvimento web aplicado à orientação profissional.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <div class="grid-duas-colunas">
+          <div class="card">
+            <h2>Estrutura de Navegação (Mapa do Site)</h2>
+            <p>Organização das páginas e recursos do portal sobre a profissão médica:</p>
+            <ul class="lista-simples">
+              <li><code>index.html</code> — Página inicial com visão geral da Medicina, banner oficial e rotina diária.</li>
+              <li><code>origem.html</code> — Landing page interativa com slogan, linha do tempo e gerador de trilha.</li>
+              <li><code>pages/habilidades.html</code> — Habilidades técnicas/comportamentais e trilha de formação.</li>
+              <li><code>pages/materiais.html</code> — Banner de divulgação, leitor online e download do E-book em PDF.</li>
+              <li><code>pages/sobre.html</code> — Arquitetura do projeto, tecnologias utilizadas e créditos.</li>
+              <li><code>docs/ebook-medicina-viva-sua-profissao.pdf</code> — Documento oficial em PDF explicando o projeto.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Por que GitHub Pages? (Site Estático)</h2>
+            <p>
+              Este portal foi desenvolvido com <strong>HTML5, CSS3 e JavaScript</strong> como um <strong>site estático</strong>,
+              preparado para hospedagem gratuita via <strong>GitHub Pages</strong>.
+            </p>
+            <p>
+              Diferente de sistemas em <strong>PHP ou WordPress</strong>, ele não exige processamento no servidor nem banco de dados
+              para exibir informações, ilustrações e o E-book em PDF, garantindo carregamento rápido e versionamento via Git/GitHub.
+            </p>
+            <div style="margin-top: 16px;">
+              <a href="../docs/ebook-medicina-viva-sua-profissao.pdf" download="Ebook-Viva-Sua-Profissao-Medicina.pdf" class="btn btn-primario">Baixar Apresentação em PDF</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-cinza">
+      <div class="container">
+        <div class="bloco-ilustrado">
+          <div>
+            <span class="etiqueta">Padronização Visual</span>
+            <h2>Identidade Visual Unificada na Área da Saúde</h2>
+            <p style="margin-top: 10px;">
+              Todas as páginas seguem a mesma folha de estilo (<code>css/style.css</code>), com paleta em vermelho clínico
+              (<code>#c71d1d</code> e <code>#e51717</code>), tipografia legível em cinza-ardósia (<code>#1e293b</code>) e um conjunto
+              padronizado de ilustrações 3D da área da saúde armazenadas em <code>img/</code>.
+            </p>
+            <div style="margin-top: 18px;">
+              <a href="../origem.html" class="btn-outline-card">Visitar Landing Page</a>
+            </div>
+          </div>
+          <figure class="moldura-imagem">
+            <img src="../img/banner-medicina.jpg" alt="Banner padronizado com identidade visual médica do site">
+            <figcaption class="legenda-imagem">Banner oficial padronizado com os elementos visuais do portal.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto <strong>Viva Sua Profissão</strong> — Curso Técnico em Desenvolvimento de Sistemas (Proz Educação)</p>
+      <p class="creditos">Desenvolvido por: Igor Gabriel Neres do Valle</p>
+    </div>
+  </footer>
+
+</body>
+</html>
